@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HOUSE THERAPY — 반포 하이엔드 주거 인테리어·건축설계</title>
+<meta name="description" content="반포 래미안퍼스티지 중심상가의 공간·건축설계, 인테리어 디자인·시공. 반포 원베일리 펜트하우스, 래미안퍼스티지, 서초 현대슈퍼빌.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#EFEEEA">
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:swap;src:url("fonts/PretendardVariable.woff2") format("woff2-variations"),url("fonts/PretendardVariable.woff2") format("woff2")}</style>
+<style>
+:root{--bg:#EFEEEA;--fg:#1E1E1C;--muted:#76736C;--line:#D3D0C8;--slot:#E2E0DA;--head-font:"Pretendard Variable",Pretendard,sans-serif;--mark-font:"Pretendard Variable",Pretendard,sans-serif;--mark-size:15px;--mark-weight:500;--mark-ls:.28em;--h1-weight:250;--h2-weight:350}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:15px;line-height:1.65;letter-spacing:-.005em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 20px}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;height:56px}
+.mark{font-family:var(--mark-font);font-size:var(--mark-size,18px);font-weight:var(--mark-weight,600);letter-spacing:var(--mark-ls,-.01em)}
+.top nav{display:flex;gap:28px;align-items:center}
+.top nav a{font-size:13px;color:var(--muted)}
+.top nav a.cta{color:var(--fg);border-bottom:1px solid var(--fg);padding-bottom:1px}
+.top nav a:not(.cta){display:none}
+/* hero */
+.hero{border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;gap:28px;padding-top:36px;padding-bottom:40px}
+.eyebrow{color:var(--muted);margin-bottom:18px}
+.hero h1{font-family:var(--head-font);font-weight:var(--h1-weight,600);font-size:clamp(30px,8.4vw,64px);line-height:1.18;letter-spacing:-.03em}
+.lede{margin-top:18px;color:var(--muted);max-width:34em}
+.facts{display:grid;grid-template-columns:1fr 1fr;margin-top:28px;border-top:1px solid var(--line)}
+.facts div{padding:12px 0;border-bottom:1px solid var(--line)}
+.facts div:nth-child(odd){padding-right:12px}
+.facts dt{color:var(--muted)}
+.facts dd{font-size:14px;margin-top:2px}
+.hero-fig figcaption,.work figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:10px;color:var(--muted)}
+/* slots */
+.slot{position:relative;aspect-ratio:var(--ar);background:var(--slot);overflow:hidden}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot .spec{position:absolute;inset:0;display:none;flex-direction:column;justify-content:space-between;padding:16px;border:1px solid var(--line);color:var(--slot-fg,var(--muted))}
+.slot.empty .spec{display:flex}
+.slot .spec b{display:block;font-family:inherit;font-size:13px;font-weight:600;color:var(--fg);letter-spacing:0;text-transform:none;margin:6px 0 4px}
+.slot .spec .cut{font-size:13px;line-height:1.55;letter-spacing:0;text-transform:none;font-family:"Pretendard Variable",Pretendard,sans-serif;color:var(--fg);opacity:.8}
+.slot .spec .path{border-top:1px solid var(--line);padding-top:8px}
+.slot .cross{position:absolute;inset:0;pointer-events:none;display:none}
+.slot.empty .cross{display:block;background:linear-gradient(to top right,transparent calc(50% - .5px),var(--line) 50%,transparent calc(50% + .5px))}
+/* sections */
+.sec{border-bottom:1px solid var(--line);padding:48px 0 56px}
+.sec-head{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:baseline;padding-bottom:16px;margin-bottom:28px;border-bottom:1px solid var(--fg)}
+.sec-head h2{font-family:var(--head-font);font-weight:var(--h2-weight,600);font-size:22px;letter-spacing:-.02em}
+.sec-head .sub{grid-column:1/-1;color:var(--muted);font-size:14px}
+.works{display:grid;gap:36px}
+.work h3{font-size:17px;font-weight:600;letter-spacing:-.01em;margin-top:2px}
+.work .meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px;color:var(--muted)}
+.work p.note{margin-top:8px;font-size:14px;color:var(--muted);max-width:30em}
+.work .cap{padding-top:12px;border-top:1px solid var(--line);margin-top:12px}
+/* index */
+.index{margin-top:44px}
+.index h3{margin-bottom:10px;color:var(--muted)}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:grid;grid-template-columns:44px 1fr auto;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.index li span:first-child,.index li span:last-child{color:var(--muted)}
+.index li.hl{color:var(--fg);font-weight:600}
+/* process */
+.steps{display:grid;gap:0;counter-reset:s;border-top:1px solid var(--line)}
+.step{padding:20px 0 24px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:52px 1fr;gap:0 8px}
+.step .n{color:var(--muted);padding-top:3px}
+.step h3{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.step h3 small{font-weight:400;color:var(--muted);font-size:12px;margin-left:6px;letter-spacing:.04em}
+.step p{margin-top:6px;color:var(--muted);font-size:14px}
+.step ul{list-style:none;margin-top:12px}
+.step li{font-size:13px;padding:5px 0;border-top:1px dashed var(--line)}
+.step li::before{content:"— ";color:var(--muted)}
+.promise{margin-top:28px;padding:18px 0;border-top:1px solid var(--fg);border-bottom:1px solid var(--line);font-family:var(--head-font);font-size:18px;line-height:1.5;letter-spacing:-.01em}
+/* form */
+.contact-grid{display:grid;gap:32px}
+.contact-copy h2{font-family:var(--head-font);font-weight:var(--h2-weight,600);font-size:26px;line-height:1.3;letter-spacing:-.02em}
+.contact-copy p{margin-top:12px;color:var(--muted)}
+.contact-copy dl{margin-top:24px;border-top:1px solid var(--line)}
+.contact-copy dl div{display:grid;grid-template-columns:72px 1fr;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.contact-copy dt{color:var(--muted)}
+form{border-top:1px solid var(--fg)}
+fieldset{border:0;border-bottom:1px solid var(--line);padding:18px 0}
+legend{float:left;width:100%;display:flex;justify-content:space-between;margin-bottom:12px;font-size:14px;font-weight:600}
+legend .mono{color:var(--muted);font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:8px;clear:both}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:9px 14px;border:1px solid var(--line);font-size:14px;line-height:1.2;cursor:pointer;background:transparent;transition:background .15s,border-color .15s,color .15s}
+.chips input:checked+span{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chips input:focus-visible+span{outline:1px solid var(--fg);outline-offset:2px}
+.row2{display:grid;gap:12px;clear:both}
+.field{display:block;clear:both}
+.field span{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:16px;color:var(--fg);background:transparent;border:0;border-bottom:1px solid var(--fg);border-radius:0;padding:8px 0;-webkit-appearance:none;appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--fg) 50%),linear-gradient(135deg,var(--fg) 50%,transparent 50%);background-position:calc(100% - 10px) 55%,calc(100% - 5px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-bottom-width:2px}
+.agree{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:var(--muted);padding:16px 0 0;clear:both}
+.agree input{margin-top:4px;accent-color:var(--fg)}
+.submit{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:20px;padding:18px 20px;background:var(--fg);color:var(--bg);border:0;border-radius:0;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.form-note{margin-top:10px;font-size:12px;color:var(--muted)}
+.done{display:none;padding:28px 0;border-bottom:1px solid var(--line)}
+.done h3{font-family:var(--head-font);font-size:20px;font-weight:var(--h2-weight,600)}
+.done p{margin-top:8px;color:var(--muted);font-size:14px}
+form.sent .q{display:none}
+form.sent .done{display:block}
+/* footer */
+footer{padding:32px 0 28px}
+.foot{display:grid;gap:18px;font-size:13px;color:var(--muted)}
+.foot .mark{color:var(--fg)}
+.credit{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);font-size:11px;letter-spacing:.04em;color:var(--muted);opacity:.75}
+@media (min-width:720px){
+  .wrap{padding:0 40px}
+  .row2{grid-template-columns:1fr 1fr}
+  .works{grid-template-columns:1fr 1fr;gap:56px 32px}
+}
+@media (min-width:1024px){
+  body{font-size:16px}
+  .wrap{padding:0 56px}
+  .top-in{height:64px}
+  .top nav a:not(.cta){display:inline}
+  .hero-grid{grid-template-columns:5fr 7fr;gap:56px;align-items:end;padding-top:72px;padding-bottom:72px}
+  .hero-grid.stack{grid-template-columns:1fr}
+  .sec{padding:88px 0 96px}
+  .sec-head{grid-template-columns:80px 1fr auto;margin-bottom:44px}
+  .sec-head .sub{grid-column:auto}
+  .steps{grid-template-columns:repeat(4,1fr);border-top:0}
+  .step{display:block;padding:0 24px 0 0;border-bottom:0;border-top:1px solid var(--line);padding-top:20px}
+  .step+.step{padding-left:24px;border-left:1px solid var(--line)}
+  .step .n{display:block;margin-bottom:28px}
+  .contact-grid{grid-template-columns:5fr 7fr;gap:72px}
+  .foot{grid-template-columns:2fr 1fr 1fr}
+  .index ol{columns:2;column-gap:40px}
+  .index li{break-inside:avoid}
+}
+
+
+.mono{font-family:"Pretendard Variable",Pretendard,sans-serif;font-feature-settings:"tnum";letter-spacing:.08em}
+.checks label{position:relative}
+.checks input{position:absolute;opacity:0;pointer-events:none}
+.checks input:checked+span{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.checks input:checked+span::before{content:"✓ "}
+.field input[type=date]{min-height:40px}
+.field input[type=email]{font-size:16px}
+/* strip image */
+.strip{border-bottom:1px solid var(--line)}
+.strip figcaption{display:flex;justify-content:space-between;padding:10px 0 14px;color:var(--muted)}
+/* features */
+.feats{display:grid;border-top:1px solid var(--line);margin-top:36px}
+.feat{display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-bottom:1px solid var(--line)}
+.feat .n{color:var(--muted);padding-top:3px}
+.feat h3{font-size:16px;font-weight:600;letter-spacing:-.01em}
+.feat p{margin-top:4px;color:var(--muted);font-size:14px}
+/* criteria table */
+.criteria{margin-top:40px}
+.criteria h3{font-family:var(--head-font);font-weight:var(--h2-weight,600);font-size:19px;letter-spacing:-.01em;margin-bottom:6px}
+.criteria > p{color:var(--muted);font-size:14px;margin-bottom:16px}
+.criteria table{width:100%;border-collapse:collapse;font-size:14px}
+.criteria th,.criteria td{text-align:left;vertical-align:top;padding:12px 0;border-top:1px solid var(--line)}
+.criteria th{width:34%;font-weight:600;padding-right:12px}
+.criteria td{color:var(--muted)}
+.criteria tr:last-child th,.criteria tr:last-child td{border-bottom:1px solid var(--line)}
+/* detail card (one site, one screen) */
+.cards{display:grid;gap:48px}
+.card{border-top:1px solid var(--fg);padding-top:16px}
+.card-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px}
+.card-head h3{font-size:19px;font-weight:600;letter-spacing:-.02em}
+.card-head .mono{color:var(--muted)}
+.card-grid{display:grid;gap:8px}
+.card-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.card-thumbs .slot .spec{padding:8px}
+.card-thumbs .slot .spec .cut,.card-thumbs .slot .spec .path{display:none}
+.card-thumbs .slot .spec{font-size:10px;letter-spacing:.02em}
+.card-thumbs .slot .spec b{font-size:11px;margin:4px 0 0}
+.card-thumbs .slot .spec > div > b + span{display:none}
+.card dl.spec-list{margin-top:16px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
+.card dl.spec-list div{padding:10px 0;border-bottom:1px solid var(--line)}
+.card dl.spec-list div:nth-child(odd){padding-right:12px}
+.card dl.spec-list dt{color:var(--muted)}
+.card dl.spec-list dd{font-size:14px;margin-top:2px}
+.card p.note{margin-top:12px;font-size:14px;color:var(--muted)}
+.card .ask{display:inline-flex;gap:8px;margin-top:14px;font-size:14px;border-bottom:1px solid var(--fg);padding-bottom:2px}
+@media (min-width:720px){
+  .feats{grid-template-columns:1fr 1fr;column-gap:32px}
+}
+@media (min-width:1024px){
+  .feats{grid-template-columns:repeat(3,1fr);column-gap:40px}
+  .criteria{display:grid;grid-template-columns:4fr 8fr;gap:56px;margin-top:64px}
+  .card{display:grid;grid-template-columns:7fr 5fr;gap:0 40px}
+  .card-head{grid-column:1/-1}
+  .card .card-body{align-self:start}
+  .card dl.spec-list{margin-top:0}
+}
+
+
+.housetherapy .hero h1{line-height:1.34;letter-spacing:-.04em}
+.housetherapy #process{background:#232321;color:#ECEAE4;--fg:#ECEAE4;--muted:#A19E96;--line:#3A3936;border-bottom:0}
+.housetherapy .promise{font-weight:300}
+.housetherapy .index li{grid-template-columns:64px 1fr auto}
+@media (min-width:1024px){
+ .housetherapy .hero h1{font-size:46px}
+ .housetherapy .works{grid-template-columns:repeat(12,1fr);gap:72px 32px}
+ .housetherapy .work:nth-child(1){grid-column:1/8}
+ .housetherapy .work:nth-child(2){grid-column:8/13;margin-top:140px}
+ .housetherapy .work:nth-child(3){grid-column:1/6}
+ .housetherapy .work:nth-child(4){grid-column:6/13;margin-top:72px}
+ .housetherapy .strip .slot{aspect-ratio:21/9 !important}
+}
+
+</style>
+</head>
+<body class="housetherapy">
+<header class="top"><div class="wrap top-in">
+  <a class="mark" href="#">HOUSE THERAPY</a>
+  <nav><a href="#works">Project</a><a href="#process">Process</a><a href="#contact" class="cta">프로젝트 문의</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <p class="eyebrow mono">House Therapy — Architecture &amp; Interior · Banpo, Seoul</p>
+    <h1>비워 둔 공간이<br>가장 오래 남습니다.</h1>
+    <p class="lede">단순함, 비례, 효율. 반포 래미안퍼스티지 중심상가에서 아파트·주상복합의 구조 변경 인테리어와 건축설계를 직접 설계하고 시공합니다.</p>
+    <dl class="facts"><div><dt class="mono">Studio</dt><dd>서초구 반포동 래미안퍼스티지 중심상가</dd></div><div><dt class="mono">Scope</dt><dd>건축설계 · 인테리어 · 리모델링</dd></div><div><dt class="mono">Recent</dt><dd>반포 원베일리 펜트하우스</dd></div><div><dt class="mono">Area</dt><dd>반포 · 서초 · 분당</dd></div></dl>
+  </div>
+  <figure class="hero-fig"><div class="slot" style="--ar:3/2"><img src="images/onebaily-penthouse-dining.jpg" alt="반포 원베일리 펜트하우스, 스톤 벽면과 간접조명 아래 유리 다이닝 테이블" loading="lazy" decoding="async"></div><figcaption class="mono"><span>반포 원베일리 Penthouse 74PY</span><span>2026</span></figcaption></figure>
+</div></section>
+
+<section id="works" class="sec"><div class="wrap">
+  <div class="sec-head"><span class="mono">01</span><h2>Selected Projects</h2><span class="sub">반포·서초의 대형 평형 현장을, 블로그 글이 아니라 한 페이지 포트폴리오로.</span></div>
+  <div class="works"><figure class="work"><div class="slot" style="--ar:3/2"><img src="images/firstage-34-l1-dining.jpg" alt="래미안퍼스티지 34평 L1 타입, 대형 타일 벽과 우드 수납장 사이 다이닝" loading="lazy" decoding="async"></div><div class="cap"><span class="mono" style="color:var(--muted)">01</span><h3>래미안퍼스티지 34평 L1 Type</h3><div class="meta mono"><span>Apartment</span><span>반포동</span><span>2026</span></div><p class="note">대형 포세린 벽면과 다크 우드 수납으로 주방과 다이닝을 한 덩어리로 묶었습니다.</p></div></figure><figure class="work"><div class="slot" style="--ar:4/5"><img src="images/firstage-72-t1-dining.jpg" alt="래미안퍼스티지 72평 T1, 화이트 매스 벽과 원목 마루 다이닝" loading="lazy" decoding="async"></div><div class="cap"><span class="mono" style="color:var(--muted)">02</span><h3>래미안퍼스티지 72PY T1</h3><div class="meta mono"><span>Apartment</span><span>반포동</span><span>2026</span></div><p class="note">벽 하나를 매스로 세워 거실과 다이닝의 경계를 정리했습니다.</p></div></figure><figure class="work"><div class="slot" style="--ar:4/5"><img src="images/superville-62-living.jpg" alt="현대슈퍼빌 62평 거실, 아이보리 모듈 소파와 서가 벽" loading="lazy" decoding="async"></div><div class="cap"><span class="mono" style="color:var(--muted)">03</span><h3>현대슈퍼빌 62PY</h3><div class="meta mono"><span>주상복합</span><span>서초</span><span>구조 변경</span></div></div></figure><figure class="work"><div class="slot" style="--ar:3/2"><img src="images/seocho-superville-77-kitchen.jpg" alt="서초 현대슈퍼빌 77평, 오크 키큰장과 화이트 아일랜드 주방" loading="lazy" decoding="async"></div><div class="cap"><span class="mono" style="color:var(--muted)">04</span><h3>서초 현대슈퍼빌 77PY</h3><div class="meta mono"><span>주상복합</span><span>서초</span><span>구조 변경</span></div><p class="note">변경 전·후 평면을 함께 보여 드리는 구조 변경 현장.</p></div></figure></div>
+  <div class="index"><h3 class="mono">Project Index — housetherapy.co.kr</h3><ol><li class="hl"><span class="mono">2026.11</span><span>반포 원베일리 PENTHOUSE</span><span class="mono">Residence</span></li><li class="hl"><span class="mono">2026.11</span><span>래미안퍼스티지 34평 L1 Type</span><span class="mono">Residence</span></li><li class=""><span class="mono">2026.11</span><span>반포 공간커피</span><span class="mono">Commercial</span></li><li class=""><span class="mono">2026.11</span><span>하우스테라피 래미안퍼스티지 사무실</span><span class="mono">Office</span></li><li class="hl"><span class="mono">2026.02</span><span>래미안 퍼스티지 72PY T1</span><span class="mono">Residence</span></li><li class=""><span class="mono">2025.06</span><span>반포래미안 퍼스티지 34PY L1</span><span class="mono">Residence</span></li><li class="hl"><span class="mono">—</span><span>서초현대슈퍼빌 77py</span><span class="mono">Residence</span></li><li class="hl"><span class="mono">—</span><span>현대슈퍼빌 62py</span><span class="mono">Residence</span></li><li class=""><span class="mono">—</span><span>분당 정자동 빌라 48Py</span><span class="mono">Residence</span></li><li class=""><span class="mono">—</span><span>반포 래미안원베일리 헤어샵</span><span class="mono">Commercial</span></li></ol></div>
+</div></section>
+<section class="strip"><div class="wrap"><figure><div class="slot" style="--ar:2/1"><img src="images/ht-living-wide.jpg" alt="하우스테라피 시공 현장, 곡면 벽과 넓은 창이 있는 거실·다이닝" loading="lazy" decoding="async"></div><figcaption class="mono"><span>Simplicity · Proportion · Efficiency</span><span>HOUSE THERAPY</span></figcaption></figure></div></section>
+<section id="process" class="sec"><div class="wrap">
+  <div class="sec-head"><span class="mono">02</span><h2>Process &amp; 견적 기준</h2><span class="sub">문의부터 사후관리까지 10단계를 네 묶음으로. 견적이 무엇으로 정해지는지도 먼저 보여 드립니다.</span></div>
+  <div class="steps"><div class="step"><span class="n mono">01 / 04</span><div><h3>문의·상담<small class="mono">Inquiry</small></h3><p>문의를 남기시면 2~3일 안에 전화드리고, 건축도면을 지참해 사무실에 오시면 가설계와 예상액을 제시합니다.</p><ul><li>문의서 접수 후 2~3일 내 연락</li><li>도면 기반 가설계</li><li>예상 공사비 제시</li></ul></div></div><div class="step"><span class="n mono">02 / 04</span><div><h3>설계 계약·실측<small class="mono">Survey</small></h3><p>설계 계약 후 현장을 실측하고, 라이프스타일을 반영한 설계 미팅을 진행합니다.</p><ul><li>설계 계약</li><li>현장 실측</li><li>1차 설계·디자인 미팅</li></ul></div></div><div class="step"><span class="n mono">03 / 04</span><div><h3>설계 확정<small class="mono">Design</small></h3><p>3D 모델링과 실제 마감 샘플, 시공 내역서를 함께 보고 확정합니다.</p><ul><li>3D 모델링</li><li>마감재 샘플</li><li>시공 내역서</li></ul></div></div><div class="step"><span class="n mono">04 / 04</span><div><h3>시공·사후관리<small class="mono">Build &amp; Care</small></h3><p>공사 중 사무실 미팅 2~3회, 준공 후 현장 미팅과 촬영, 1년 A/S까지.</p><ul><li>공사 중 미팅 2~3회</li><li>준공 청소·현장 미팅</li><li>A/S 1년</li></ul></div></div></div>
+  
+  <div class="criteria"><div><h3>견적은 이렇게 정해집니다</h3><p>평당 단가 하나로 말씀드리지 않습니다. 아래 네 가지를 상담에서 확인한 뒤 내역서로 제시합니다.</p></div><table><tr><th>평형·타입</th><td>같은 단지라도 타입(L1·T1 등)에 따라 철거·설비 범위가 달라집니다.</td></tr><tr><th>구조 변경 범위</th><td>벽체 이동, 주방·욕실 위치 변경, 천장 구조 등 평면을 얼마나 바꾸는지.</td></tr><tr><th>마감재 등급</th><td>포세린 타일, 원목 마루, 스톤 등 샘플로 확정한 실제 자재 기준.</td></tr><tr><th>공사 기간·관리 규정</th><td>입주 일정과 단지 관리사무소 공사 규정에 맞춘 공정.</td></tr></table></div>
+  <p class="promise">상담 오실 때 건축도면을 지참해 주시면, 그 자리에서 가설계부터 그려 드립니다.</p>
+</div></section>
+
+<section id="contact" class="sec"><div class="wrap contact-grid">
+  <div class="contact-copy">
+    <span class="mono" style="color:var(--muted)">03 — Project Inquiry</span>
+    <h2 style="margin-top:14px">프로젝트 문의,<br>도면 한 장이면 시작됩니다.</h2>
+    <p>평형과 일정, 구조 변경 여부만 남겨 주세요. 확인 후 2~3일 안에 송상철 대표가 직접 연락드립니다.</p>
+    <dl><div><dt class="mono">Tel</dt><dd>02-3477-0518</dd></div><div><dt class="mono">Mail</dt><dd>ht6788@naver.com</dd></div><div><dt class="mono">Studio</dt><dd>서울 서초구 반포동 18-3 래미안퍼스티지 중심상가 B13호</dd></div><div><dt class="mono">CEO</dt><dd>송상철</dd></div></dl>
+  </div>
+  <form id="consult" novalidate>
+    <div class="q">
+      <fieldset class=""><legend><span>프로젝트 유형</span><span class="mono">Type</span></legend><div class="chips"><label><input type="radio" name="type" value="아파트 전체" required><span>아파트 전체</span></label><label><input type="radio" name="type" value="주상복합·펜트하우스"><span>주상복합·펜트하우스</span></label><label><input type="radio" name="type" value="빌라·단독주택"><span>빌라·단독주택</span></label><label><input type="radio" name="type" value="상업·오피스"><span>상업·오피스</span></label><label><input type="radio" name="type" value="건축설계"><span>건축설계</span></label></div></fieldset><fieldset class="key"><legend><span>평형</span><span class="mono">Size</span></legend><div class="chips"><label><input type="radio" name="size" value="30평대" required><span>30평대</span></label><label><input type="radio" name="size" value="40–50평대"><span>40–50평대</span></label><label><input type="radio" name="size" value="60–70평대"><span>60–70평대</span></label><label><input type="radio" name="size" value="80평 이상"><span>80평 이상</span></label></div></fieldset><fieldset class="key"><legend><span>예산 범위</span><span class="mono">Budget</span></legend><div class="chips"><label><input type="radio" name="budget" value="2억 미만" required><span>2억 미만</span></label><label><input type="radio" name="budget" value="2–4억"><span>2–4억</span></label><label><input type="radio" name="budget" value="4–6억"><span>4–6억</span></label><label><input type="radio" name="budget" value="6억 이상"><span>6억 이상</span></label><label><input type="radio" name="budget" value="상담 후 결정"><span>상담 후 결정</span></label></div></fieldset><fieldset class=""><legend><span>구조 변경</span><span class="mono">Layout</span></legend><div class="chips"><label><input type="radio" name="layout" value="구조 변경 포함" required><span>구조 변경 포함</span></label><label><input type="radio" name="layout" value="마감 위주"><span>마감 위주</span></label><label><input type="radio" name="layout" value="아직 모름"><span>아직 모름</span></label></div></fieldset><fieldset class=""><legend><span>건축도면</span><span class="mono">Drawing</span></legend><div class="chips"><label><input type="radio" name="drawing" value="보유" required><span>보유</span></label><label><input type="radio" name="drawing" value="미보유"><span>미보유</span></label></div></fieldset><fieldset class=""><legend><span>희망 일정</span><span class="mono">Schedule</span></legend><label class="field"><span>착공 희망 시기</span><select name="schedule" required><option value="">선택해 주세요</option><option>3개월 이내</option><option>3–6개월</option><option>6개월 이후</option><option>미정</option></select></label></fieldset>
+      <fieldset><legend><span>연락처</span><span class="mono">Contact</span></legend>
+        <div class="row2">
+          <label class="field"><span>성함</span><input name="name" autocomplete="name" required placeholder="홍길동"></label>
+          <label class="field"><span>연락처</span><input name="tel" type="tel" inputmode="tel" autocomplete="tel" required placeholder="010-0000-0000"></label>
+        </div>
+        <label class="field" style="margin-top:14px"><span>이메일 (선택)</span><input name="email" type="email" autocomplete="email" placeholder="name@example.com"></label>
+        <label class="field" style="margin-top:14px"><span>단지명·타입 (선택)</span><input name="memo" placeholder="예: 래미안원베일리 펜트하우스, 반포자이 84㎡"></label>
+        <label class="agree"><input type="checkbox" required> <span>상담 연락을 위해 성함과 연락처를 수집하는 데 동의합니다.</span></label>
+      </fieldset>
+      <button class="submit" type="submit"><span>프로젝트 문의 보내기</span><span class="mono">→</span></button>
+      <p class="form-note">시안 화면입니다. 실제 오픈 시 접수 내용이 메일·문자로 바로 전달되도록 연결합니다.</p>
+    </div>
+    <div class="done"><span class="mono" style="color:var(--muted)">Received</span><h3>접수되었습니다.</h3><p>확인 후 2~3일 안에 연락드립니다. 상담 시 건축도면을 지참해 주세요. (시안: 실제 전송되지 않음)</p></div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="foot"><div><span class='mark'>HOUSE THERAPY</span><br>공간·건축설계 / 인테리어디자인</div><div>서울 서초구 반포동 18-3<br>래미안퍼스티지 중심상가 B13호</div><div>02-3477-0518<br>ht6788@naver.com</div></div>
+  <p class="credit">Preview proposed by WeThru</p>
+</div></footer>
+<script>
+document.querySelectorAll('.slot img').forEach(function(i){
+  function miss(){i.closest('.slot').classList.add('empty');i.remove();}
+  if(i.complete&&i.naturalWidth===0){miss();}else{i.addEventListener('error',miss);}
+});
+var f=document.getElementById('consult');
+if(f){f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;f.classList.add('sent');f.scrollIntoView({block:'start'});});}
+</script>
+</body>
+</html>
