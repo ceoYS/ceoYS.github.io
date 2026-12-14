@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>소상공인 홈페이지 실전 가이드 무료 배포 | WeThru</title>
+<meta name="description" content="첫 화면 체크리스트, AI 검색 노출 확인법, 견적 비교표 — 사장님이 직접 점검할 수 있는 PDF 3종을 무료로 받아 가세요.">
+<link rel="canonical" href="https://ceoys.github.io/wethru-hub/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="WeThru">
+<meta property="og:url" content="https://ceoys.github.io/wethru-hub/">
+<meta property="og:title" content="소상공인 홈페이지 실전 가이드 무료 배포">
+<meta property="og:description" content="PDF 3종 · 바로 적용 · 12.14 업데이트 — 첫 화면 체크리스트 · AI 검색 노출 확인법 · 견적 비교표">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#F7F6F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23172638'/%3E%3Cpath d='M7 11L11 21L16 14L21 21L25 11' fill='none' stroke='%23F7F6F2' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<!-- =====================================================================
+  ▶ 교체 자리 안내 (이 파일만 고치면 됩니다)
+  1) 스레드·인스타 주소  → 아래 HUB_CONFIG 의 threads / instagram 에 URL 입력
+     (비어 있으면 상단에서 누를 때 "준비 중" 안내가 뜹니다)
+  2) 제휴 특가 링크      → 아래 '제휴 특가' 섹션 각 카드의 data-link="" 안에
+     쿠팡 파트너스 링크(link.coupang.com/...)를 넣으면 버튼이 자동으로 켜집니다.
+     data-price / data-origin 에 가격을 넣으면 가격도 표시됩니다.
+  ※ 남의 자료·남의 제휴 링크는 넣지 마세요.
+====================================================================== -->
+<script>
+window.HUB_CONFIG = {
+  threads: "",    // 예: "https://www.threads.net/@wethru"
+  instagram: ""   // 예: "https://www.instagram.com/wethru"
+};
+</script>
+
+<style>
+:root{
+  --bg:#F7F6F2; --surface:#fff; --ink:#172638; --muted:#66758A; --soft:#8A94A6;
+  --line:rgba(23,38,56,.12); --line-2:rgba(23,38,56,.08);
+  --accent:#9A6A3C; --kakao:#FEE500; --kakao-ink:#191919;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:Pretendard Variable,Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  font-size:16px; line-height:1.65; word-break:keep-all;
+  -webkit-font-smoothing:antialiased; padding-bottom:env(safe-area-inset-bottom);
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:600px;margin:0 auto;padding:0 18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ── 상단 바 ── */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(247,246,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-2)}
+.topbar .in{max-width:600px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;letter-spacing:.14em;font-size:14px}
+.brand svg{width:26px;height:26px;border-radius:7px;display:block}
+.topbar .sp{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:8px 12px;border:1px solid var(--line);
+  border-radius:999px;font-size:13px;font-weight:600;color:#31445C;background:#fff;line-height:1;
+  min-height:36px;transition:background .15s,border-color .15s}
+.pill:hover{border-color:rgba(23,38,56,.3)}
+.pill svg{width:13px;height:13px;opacity:.55}
+
+/* ── 히어로 ── */
+header.hero{padding:34px 0 8px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--accent);margin-bottom:14px}
+h1{font-size:32px;line-height:1.25;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{margin-top:14px;font-size:16.5px;line-height:1.7;color:#3B4A5E}
+.lede b{font-weight:700;color:var(--ink)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.badge{font-size:12.5px;font-weight:600;color:#31445C;background:#EFEDE6;border:1px solid var(--line-2);
+  border-radius:999px;padding:6px 11px;line-height:1.2}
+.badge.now{background:var(--ink);color:#F7F6F2;border-color:var(--ink)}
+
+/* ── 사용법 3단 ── */
+.howto{margin-top:22px;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r);
+  padding:16px 16px 14px}
+.howto ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14.5px;font-weight:600;color:#31445C}
+.howto li{display:flex;align-items:center;gap:7px}
+.howto .n{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;
+  background:var(--ink);color:#F7F6F2;font-size:11.5px;font-weight:700;flex:none}
+.howto .arw{color:#C2C8D2;font-size:13px}
+.howto .after{margin-top:10px;font-size:13px;color:var(--muted)}
+
+/* ── 섹션 ── */
+section{padding-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:9px;margin-bottom:4px}
+.sec-no{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--accent)}
+h2{font-size:20px;font-weight:800;letter-spacing:-.025em;line-height:1.35}
+.sec-sub{font-size:14px;color:var(--muted);margin-top:3px}
+.rule{height:1px;background:var(--line);margin:14px 0 16px}
+
+/* ── 자료 카드 ── */
+.doc{background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r);padding:16px;margin-bottom:12px;
+  box-shadow:0 1px 0 rgba(23,38,56,.02)}
+.doc-top{display:flex;gap:11px;align-items:flex-start}
+.doc-ico{flex:none;width:40px;height:40px;border-radius:11px;background:#F1EFE8;display:flex;align-items:center;justify-content:center}
+.doc-ico svg{width:21px;height:21px;stroke:var(--ink);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.doc h3{font-size:17px;font-weight:700;letter-spacing:-.02em;line-height:1.4}
+.doc .desc{font-size:14px;color:#54637A;margin-top:5px;line-height:1.6}
+.meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.meta span{font-size:11.5px;font-weight:600;color:#65718A;background:#F4F2EC;border-radius:6px;padding:3px 7px}
+.acts{display:flex;gap:8px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:50px;border-radius:11px;
+  font-size:15px;font-weight:700;letter-spacing:-.01em;cursor:pointer;border:1px solid transparent;
+  transition:transform .08s ease, background .15s, border-color .15s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:translateY(1px)}
+.btn-dl{flex:1;background:var(--ink);color:#F7F6F2}
+.btn-dl:hover{background:#213449}
+.btn-dl svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn-pv{flex:none;padding:0 16px;background:#fff;color:var(--ink);border-color:var(--line);font-weight:600;font-size:14px}
+.btn-pv:hover{border-color:rgba(23,38,56,.32)}
+.btn-pv svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.6}
+.hint{margin-top:16px;font-size:13px;color:var(--soft);line-height:1.65}
+.hint b{color:var(--muted);font-weight:600}
+
+/* ── 카톡 CTA ── */
+.cta{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;text-align:center}
+.cta h2{font-size:19px}
+.cta p{font-size:14.5px;color:#4A5A70;margin-top:8px;line-height:1.65}
+.btn-kakao{margin-top:16px;display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:54px;
+  background:var(--kakao);color:var(--kakao-ink);border-radius:12px;font-size:16px;font-weight:800;letter-spacing:-.01em}
+.btn-kakao:hover{filter:brightness(.97)}
+.btn-kakao svg{width:20px;height:20px;fill:var(--kakao-ink)}
+.cta .fine{margin-top:10px;font-size:12.5px;color:var(--soft)}
+
+/* ── 제휴 특가 ── */
+.aff-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.aff{background:#fff;border:1px solid var(--line-2);border-radius:12px;padding:13px;display:flex;flex-direction:column;gap:7px}
+.aff .tag{font-size:11px;font-weight:700;color:#8A6B3F;background:#F4EFE4;border-radius:6px;padding:3px 7px;align-self:flex-start}
+.aff h3{font-size:14.5px;font-weight:700;line-height:1.45;letter-spacing:-.02em}
+.aff p{font-size:12.5px;color:var(--muted);line-height:1.55}
+.aff .price{font-size:14px;font-weight:800;letter-spacing:-.01em;margin-top:auto}
+.aff .price del{font-size:11.5px;color:#A9B1BD;font-weight:500;margin-left:5px}
+.aff-btn{display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:9px;font-size:13px;
+  font-weight:700;background:#F2F1EC;color:#8A94A6;border:1px dashed rgba(23,38,56,.16);cursor:default;padding:0 8px}
+.aff-btn.live{background:var(--ink);color:#F7F6F2;border:1px solid var(--ink);cursor:pointer}
+.aff-btn.live:hover{background:#213449}
+.aff-note{margin-top:12px;font-size:12.5px;color:var(--soft);line-height:1.6}
+
+/* ── 푸터 ── */
+footer{margin-top:36px;border-top:1px solid var(--line);padding:22px 0 40px}
+.f-brand{display:flex;align-items:center;gap:8px;font-weight:700;letter-spacing:.14em;font-size:13px}
+.f-brand svg{width:22px;height:22px;border-radius:6px}
+footer p{font-size:12.5px;color:var(--soft);line-height:1.75;margin-top:10px}
+footer .disc{margin-top:14px;padding:11px 12px;background:#F1EFE9;border-radius:8px;font-size:12px;color:#6B7686;line-height:1.65}
+footer a.ink{color:#4A5A70;text-decoration:underline;text-underline-offset:2px}
+
+/* ── 토스트 ── */
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);background:rgba(23,38,56,.95);color:#F7F6F2;
+  font-size:13.5px;font-weight:600;padding:12px 16px;border-radius:10px;opacity:0;pointer-events:none;
+  transition:opacity .18s,transform .18s;z-index:60;max-width:calc(100% - 36px);text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:520px){
+  .aff-grid{grid-template-columns:1fr}
+}
+@media (max-width:360px){
+  h1{font-size:28px}
+  .aff-grid{grid-template-columns:1fr}
+  .acts{flex-direction:column}
+  .btn-pv{min-height:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="in">
+    <a class="brand" href="https://wethru.com" aria-label="WeThru 홈페이지">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#172638"/><path d="M7 11L11 21L16 14L21 21L25 11" fill="none" stroke="#F7F6F2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>WE THRU</span>
+    </a>
+    <div class="sp"></div>
+    <a class="pill" href="#" id="lnk-threads" data-social="threads">스레드<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7v8" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a class="pill" href="#" id="lnk-instagram" data-social="instagram">인스타<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7v8" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+
+    <header class="hero">
+      <div class="kicker">무료 자료 배포 · 2026.12</div>
+      <h1>사장님을 위한<br>홈페이지 실전 가이드<br><em>무료 배포</em></h1>
+      <p class="lede">홈페이지를 새로 만들지 않아도 됩니다. <b>지금 있는 화면에서 무엇을 먼저 고칠지</b> — 점검하고, 비교하고, 견적의 함정을 피하는 데 필요한 자료 3종을 PDF로 정리했습니다.</p>
+      <div class="badges">
+        <span class="badge">PDF 3종</span>
+        <span class="badge">바로 적용</span>
+        <span class="badge now">12.14 업데이트</span>
+      </div>
+
+      <div class="howto">
+        <ol>
+          <li><span class="n">1</span>PDF 다운</li>
+          <li class="arw" aria-hidden="true">→</li>
+          <li><span class="n">2</span>내 가게·홈페이지 점검</li>
+          <li class="arw" aria-hidden="true">→</li>
+          <li><span class="n">3</span>카톡 채널 무료 진단</li>
+        </ol>
+        <p class="after">세 장이면 끝납니다. 인쇄해서 쓰셔도 되고, 휴대폰에 저장해 두고 보셔도 됩니다.</p>
+      </div>
+    </header>
+
+    <section id="docs">
+      <div class="sec-head"><span class="sec-no">01</span><h2>무료 자료 3종</h2></div>
+      <p class="sec-sub">한 장에 하나씩, 오늘 바로 쓸 수 있는 것만 담았습니다.</p>
+      <div class="rule"></div>
+
+      <article class="doc">
+        <div class="doc-top">
+          <div class="doc-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 9l1.6 1.6L12 8M8 15l1.6 1.6L12 14M14 10h3M14 16h3"/></svg>
+          </div>
+          <div>
+            <h3>홈페이지 첫 화면 체크리스트</h3>
+            <p class="desc">5초 안에 고객이 문의하게 만드는 첫 화면 7가지 점검 항목. 모바일 가독성·문의 버튼·신뢰 요소를 휴대폰으로 직접 확인합니다.</p>
+          </div>
+        </div>
+        <div class="meta"><span>4쪽</span><span>7개 항목</span><span>30분 점검</span><span>0.5MB</span></div>
+        <div class="acts">
+          <a class="btn btn-dl" href="assets/pdfs/01-homepage-first-screen-checklist.pdf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>PDF 다운로드
+          </a>
+          <a class="btn btn-pv" href="assets/pdfs/01-homepage-first-screen-checklist.pdf" target="_blank" rel="noopener">미리보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg></a>
+        </div>
+      </article>
+
+      <article class="doc">
+        <div class="doc-top">
+          <div class="doc-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 10.5h5M10.5 8v5"/></svg>
+          </div>
+          <div>
+            <h3>챗GPT에 우리 가게 나오는지 확인하는 법</h3>
+            <p class="desc">손님이 AI에게 물을 때 우리 가게가 언급되는지, 어떤 정보로 소개되는지 확인하는 5단계. 질문 4종과 기본 세팅 체크포인트.</p>
+          </div>
+        </div>
+        <div class="meta"><span>4쪽</span><span>질문 4종</span><span>10분 확인</span><span>0.6MB</span></div>
+        <div class="acts">
+          <a class="btn btn-dl" href="assets/pdfs/02-ai-search-visibility-check.pdf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>PDF 다운로드
+          </a>
+          <a class="btn btn-pv" href="assets/pdfs/02-ai-search-visibility-check.pdf" target="_blank" rel="noopener">미리보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg></a>
+        </div>
+      </article>
+
+      <article class="doc">
+        <div class="doc-top">
+          <div class="doc-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9h17M9 9v10.5M3.5 14.5h17"/></svg>
+          </div>
+          <div>
+            <h3>홈페이지 견적 비교표</h3>
+            <p class="desc">기성 템플릿 월 임대형 · 일반 에이전시 · 100% 자체 디자인 1회 구축(79만 원, VAT 별도)의 1년·2년 총비용 비교와 견적서 함정 12가지.</p>
+          </div>
+        </div>
+        <div class="meta"><span>4쪽</span><span>3가지 방식</span><span>함정 체크 12</span><span>0.6MB</span></div>
+        <div class="acts">
+          <a class="btn btn-dl" href="assets/pdfs/03-website-quote-comparison.pdf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>PDF 다운로드
+          </a>
+          <a class="btn btn-pv" href="assets/pdfs/03-website-quote-comparison.pdf" target="_blank" rel="noopener">미리보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg></a>
+        </div>
+      </article>
+
+      <p class="hint">
+        <b>다운로드가 안 되면</b> 사파리·크롬 기준으로 열어 주세요. 카카오톡·인스타 안에서 열린 화면이라면 오른쪽 위 <b>···</b> → ‘다른 브라우저로 열기’를 눌러 주세요.
+        미리보기에서 저장하려면 공유 → ‘파일에 저장’을 누르면 됩니다.
+      </p>
+    </section>
+
+    <section id="contact">
+      <div class="cta">
+        <h2>우리 가게는 어디부터 고쳐야 할까요?</h2>
+        <p>가게 이름과 홈페이지 주소만 보내주시면, 위 자료의 기준으로 직접 확인해서 <b>지금 고칠 수 있는 것 3가지</b>를 정리해 드립니다. 영업 전화는 따로 드리지 않습니다.</p>
+        <a class="btn-kakao" href="https://pf.kakao.com/_wRVBX/chat" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-4.7 0-8.5 3-8.5 6.7 0 2.4 1.6 4.5 4 5.7l-.9 3.2c-.1.4.3.7.7.5l3.8-2.4c.3 0 .6.1.9.1 4.7 0 8.5-3 8.5-6.7S16.7 3.5 12 3.5z"/></svg>
+          카카오톡 채널로 무료 진단 받기
+        </a>
+        <p class="fine">평일 10:00–19:00 · 남겨 주시면 순서대로 답변드립니다</p>
+      </div>
+    </section>
+
+    <section id="affiliate">
+      <div class="sec-head"><span class="sec-no">02</span><h2>⚡ 사장님 작업실·매장 필수품 제휴 특가</h2></div>
+      <p class="sec-sub">가게를 꾸미고 사진을 찍는 데 실제로 쓰는 물건만 모아 두었습니다. 가격·재고는 수시로 바뀝니다.</p>
+      <div class="rule"></div>
+
+      <!-- 제휴 카드: data-link 에 쿠팡 파트너스 링크를 넣으면 버튼이 자동 활성화됩니다 -->
+      <div class="aff-grid">
+        <article class="aff" data-link="" data-price="" data-origin="">
+          <span class="tag">조명</span>
+          <h3>매장 사진이 달라지는 조명</h3>
+          <p>형광등 아래에서 찍은 사진은 늘 노랗게 나옵니다. 색온도 조절 조명 하나로 메뉴 사진이 바뀝니다.</p>
+          <span class="price">가격 확인 예정</span>
+          <button class="aff-btn" type="button" disabled>링크 연결 예정</button>
+        </article>
+
+        <article class="aff" data-link="" data-price="" data-origin="">
+          <span class="tag">촬영</span>
+          <h3>휴대폰 삼각대·셀카봉</h3>
+          <p>매장 전체 샷은 손으로 들면 흔들립니다. 삼각대에 고정하고 타이머로 찍으면 바로 쓸 수 있습니다.</p>
+          <span class="price">가격 확인 예정</span>
+          <button class="aff-btn" type="button" disabled>링크 연결 예정</button>
+        </article>
+
+        <article class="aff" data-link="" data-price="" data-origin="">
+          <span class="tag">출력</span>
+          <h3>가격표·안내문 라벨 스티커</h3>
+          <p>메뉴 가격이 바뀔 때마다 인쇄소를 갈 필요 없습니다. 라벨 프린터로 그 자리에서 붙입니다.</p>
+          <span class="price">가격 확인 예정</span>
+          <button class="aff-btn" type="button" disabled>링크 연결 예정</button>
+        </article>
+
+        <article class="aff" data-link="" data-price="" data-origin="">
+          <span class="tag">정리</span>
+          <h3>카운터 케이블·서류 정리함</h3>
+          <p>계산대 위가 정리되면 사진도 손님 응대도 편해집니다. 눈에 안 보이게 한 번에 정리하세요.</p>
+          <span class="price">가격 확인 예정</span>
+          <button class="aff-btn" type="button" disabled>링크 연결 예정</button>
+        </article>
+      </div>
+      <p class="aff-note">이 자리는 준비 중입니다. 링크가 연결되면 상품 사진·가격과 함께 바로 보실 수 있습니다.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#172638"/><path d="M7 11L11 21L16 14L21 21L25 11" fill="none" stroke="#F7F6F2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      WE THRU
+    </div>
+    <p>무료 배포 자료입니다. 받아 가셔서 매장과 홈페이지 점검에 쓰세요. 재판매는 하지 말아 주세요.<br>
+      <a class="ink" href="https://wethru.com">wethru.com</a> · <a class="ink" href="https://pf.kakao.com/_wRVBX/chat">카카오톡 채널</a> · 2026.12.14 업데이트</p>
+    <div class="disc">
+      이 페이지에는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제휴 링크를 통한 구매는 상품 가격에 영향을 주지 않습니다.
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ── 토스트 ── */
+  var toastEl = document.getElementById("toast"), tId = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("on");
+    clearTimeout(tId);
+    tId = setTimeout(function () { toastEl.classList.remove("on"); }, 2400);
+  }
+
+  /* ── 스레드·인스타: 주소가 비어 있으면 '준비 중' 안내 ── */
+  var cfg = window.HUB_CONFIG || {};
+  Array.prototype.forEach.call(document.querySelectorAll("[data-social]"), function (a) {
+    var key = a.getAttribute("data-social");
+    var url = (cfg[key] || "").trim();
+    var label = key === "threads" ? "스레드" : "인스타그램";
+    if (url) {
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.setAttribute("aria-label", label + " 새 창에서 열기");
+    } else {
+      a.href = "#";
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        toast(label + " 주소를 준비하고 있습니다. 곧 열 예정입니다.");
+      });
+    }
+  });
+
+  /* ── 제휴 카드: data-link 가 있으면 버튼 활성화 ── */
+  function won(n) {
+    n = String(n).replace(/[^0-9]/g, "");
+    return n ? Number(n).toLocaleString("ko-KR") + "원" : "";
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".aff"), function (card) {
+    var link = (card.getAttribute("data-link") || "").trim();
+    if (!link) return;
+    var btn = card.querySelector(".aff-btn");
+    var priceEl = card.querySelector(".price");
+    var price = won(card.getAttribute("data-price"));
+    var origin = won(card.getAttribute("data-origin"));
+    if (price) {
+      priceEl.innerHTML = price + (origin ? ' <del>' + origin + "</del>" : "");
+    }
+    btn.disabled = false;
+    btn.classList.add("live");
+    btn.textContent = "쿠팡에서 보기 ↗";
+    btn.addEventListener("click", function () {
+      window.open(link, "_blank", "noopener");
+    });
+  });
+})();
+</script>
+</body>
+</html>
