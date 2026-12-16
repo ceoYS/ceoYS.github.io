@@ -157,10 +157,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .mk-rows .pr{color:var(--ink-2);white-space:nowrap}
 .mk-quote{margin:14px 18px;padding:12px 13px;background:var(--surface);border-radius:10px;font-size:11px;line-height:1.6;color:var(--ink-2)}
 .mk-bar{position:absolute;left:0;right:0;bottom:0;display:flex;gap:6px;padding:10px 12px 14px;background:#fff;border-top:1px solid rgba(17,20,24,.07)}
-.mk-bar a{flex:1;text-align:center;font-size:11.5px;font-weight:700;padding:11px 0;border-radius:9px;background:#111418;color:#fff}
-.mk-bar a.ka{background:#fee500;color:#191600}
-.mock[data-ind="cafe"] .mk-bar a:first-child{background:#1f1a17}
-.mock[data-ind="craft"] .mk-bar a:first-child{background:#2c3b2f}
+.mk-bar .mbtn{flex:1;text-align:center;font-size:11.5px;font-weight:700;padding:11px 0;border-radius:9px;background:#111418;color:#fff}
+.mk-bar .mbtn.ka{background:#fee500;color:#191600}
+.mock[data-ind="cafe"] .mk-bar .mbtn:first-child{background:#1f1a17}
+.mock[data-ind="craft"] .mk-bar .mbtn:first-child{background:#2c3b2f}
 .mock[data-ind="craft"] .mk-hero img{height:262px}
 .caption{margin-top:14px;font-size:12.5px;color:var(--ink-3);text-align:center;line-height:1.6}
 
@@ -187,11 +187,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .mini .ph .t{position:absolute;left:12px;right:12px;bottom:11px;color:#fff;font-size:13px;font-weight:700;line-height:1.35;letter-spacing:-.02em}
 .mini .ph .g{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,16,.05),rgba(10,12,16,.62))}
 .mini .ph .badge{position:absolute;left:12px;top:11px;font-size:9.5px;letter-spacing:.1em;color:#fff;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:3px 7px}
-.mini .two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.mini .two img{width:100%;height:62px;object-fit:cover;border-radius:7px}
+.mini .two{display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:1 1 auto;min-height:58px}
+.mini .two img{width:100%;height:100%;object-fit:cover;border-radius:7px}
 .mini .ln{height:6px;border-radius:3px;background:#eef0f3;flex:0 0 auto}
 .mini .ln.s{width:62%}
-.mini-info{display:grid;gap:6px;align-content:space-between;flex:1 1 auto}
+.mini-info{display:grid;gap:0;flex:0 0 auto}
 .mini-info div{display:flex;justify-content:space-between;font-size:10.5px;color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:5px}
 .mini-info div b{font-weight:600;color:var(--ink)}
 .mini-map{height:88px;border-radius:9px;background:
@@ -202,14 +202,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .mini-map .r1{top:34px;transform:rotate(-4deg)}
 .mini-map .r2{top:64px;transform:rotate(3deg)}
 .mini-map .pin{position:absolute;left:50%;top:44px;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:50% 50% 50% 0;background:var(--brand);rotate:-45deg;box-shadow:0 0 0 3px rgba(49,130,246,.22)}
-.mini-faq{display:grid;gap:6px;flex:1 1 auto;align-content:space-between}
+.mini-faq{display:grid;gap:6px;flex:0 0 auto}
 .mini-faq div{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:10.5px;color:var(--ink-2);border:1px solid var(--line);border-radius:8px;padding:7px 9px}
 .mini-faq i{font-style:normal;color:var(--ink-3)}
 .mini-chat{display:grid;gap:6px;justify-items:start}
 .mini-chat .b{font-size:10.5px;line-height:1.5;padding:7px 9px;border-radius:3px 9px 9px 9px;background:var(--surface);color:var(--ink-2);max-width:88%}
 .mini-chat .b.me{justify-self:end;background:#fee500;color:#191600;border-radius:9px 3px 9px 9px}
-.locked .shot .blurwrap{filter:blur(1.5px);opacity:.92}
-.lock{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.62))}
+.locked .shot .blurwrap{opacity:1}
+.lock{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:26px;background:linear-gradient(180deg,rgba(255,255,255,0) 26%,rgba(255,255,255,.72) 68%,#fff 100%)}
 .lock span{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line-strong);border-radius:999px;padding:8px 13px;font-size:11.5px;font-weight:700;color:var(--ink-2);box-shadow:0 6px 16px -10px rgba(17,20,24,.4)}
 .lock span::before{content:"";width:9px;height:11px;border:1.6px solid var(--ink-2);border-radius:2px;box-shadow:0 -5px 0 -1px transparent;background:
   radial-gradient(circle at 50% 38%,var(--ink-2) 1.4px,transparent 1.6px)}
@@ -482,7 +482,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
                     </ul>
                   </div>
                 </div>
-                <div class="mk-bar"><a href="#main">전화 상담</a><a class="ka" href="#main">카톡 상담</a></div>
+                <div class="mk-bar"><span class="mbtn">전화 상담</span><span class="mbtn ka">카톡 상담</span></div>
               </div>
 
               <!-- 외식 -->
@@ -519,7 +519,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
                     </ul>
                   </div>
                 </div>
-                <div class="mk-bar"><a href="#main">오시는 길</a><a class="ka" href="#main">카톡 예약</a></div>
+                <div class="mk-bar"><span class="mbtn">오시는 길</span><span class="mbtn ka">카톡 예약</span></div>
               </div>
 
               <!-- 1인 브랜드 -->
@@ -553,7 +553,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
                   </div>
                   <div class="mk-quote">“선물용으로 주문했는데 포장까지 손으로 해 주셔서 그대로 전했습니다.”<br><span style="color:#8a919c">— 주문제작 고객</span></div>
                 </div>
-                <div class="mk-bar"><a href="#main">클래스 문의</a><a class="ka" href="#main">카톡 상담</a></div>
+                <div class="mk-bar"><span class="mbtn">클래스 문의</span><span class="mbtn ka">카톡 상담</span></div>
               </div>
 
             </div>
