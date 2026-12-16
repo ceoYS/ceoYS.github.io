@@ -8,6 +8,7 @@
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/wethru-wordmark.png">
+<link rel="preload" href="assets/pretendard-var.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:title" content="내 가게가 홈페이지에서는 이렇게 보입니다 | WeThru">
 <meta property="og:description" content="인스타그램 링크만 주시면 24시간 안에 1페이지 시안을 무료로. 코어 790,000원(VAT 별도), 월 호스팅 0원.">
 <meta property="og:type" content="website">
@@ -281,7 +282,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .case .info li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border:1.4px solid var(--brand);border-radius:50%}
 .case .info .links{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
 .case-shot{position:relative;border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:18px 18px 0;overflow:hidden}
-.case-shot .pc{width:100%;max-height:420px;object-fit:cover;object-position:top center;border-radius:10px 10px 0 0;border:1px solid var(--line);border-bottom:0}
+.case-shot .pc{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;border-radius:10px 10px 0 0;border:1px solid var(--line);border-bottom:0}
 .case-shot .mobile{position:absolute;right:14px;bottom:0;width:104px;border:3px solid #14171c;border-radius:14px;overflow:hidden;box-shadow:0 12px 26px -14px rgba(14,17,22,.5)}
 .case-shot .mobile img{width:100%;height:auto}
 
@@ -310,7 +311,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .step p{margin-top:8px;font-size:13px;line-height:1.66;color:var(--ink-2)}
 
 /* ---------- faq ---------- */
-.faq{margin-top:32px;border-top:1px solid var(--line)}
+.faq{margin-top:32px;border-top:1px solid var(--line);max-width:860px}
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{
   list-style:none;cursor:pointer;display:flex;align-items:flex-start;justify-content:space-between;gap:18px;
@@ -641,8 +642,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <div class="shot">
             <div class="mini">
               <div class="two">
-                <img src="assets/work-kitchen.webp" alt="시공 사례 예시 사진 1" width="760" height="504">
-                <img src="assets/menu-counter.webp" alt="사례 예시 사진 2" width="760" height="427">
+                <img loading="lazy" decoding="async" src="assets/work-kitchen.webp" alt="시공 사례 예시 사진 1" width="760" height="504">
+                <img loading="lazy" decoding="async" src="assets/menu-counter.webp" alt="사례 예시 사진 2" width="760" height="427">
               </div>
               <div class="mini-info">
                 <div><span>주방 · 마포 32평</span><b>2025</b></div>
@@ -856,8 +857,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           </div>
         </div>
         <div class="case-shot">
-          <img class="pc" src="assets/ikki-pc.webp" alt="이끼아카이브 홈페이지 PC 화면: 어두운 배경에 천장에 매단 초록 행잉 작품과 ‘공간에 숲을 들입니다’ 문구" width="1280" height="1360">
-          <div class="mobile"><img src="assets/ikki-mobile.webp" alt="이끼아카이브 홈페이지 모바일 화면" width="780" height="1688"></div>
+          <img class="pc" loading="lazy" decoding="async" src="assets/ikki-pc.webp" alt="이끼아카이브 홈페이지 PC 화면: 어두운 배경에 천장에 매단 초록 행잉 작품과 ‘공간에 숲을 들입니다’ 문구" width="1280" height="1360">
+          <div class="mobile"><img loading="lazy" decoding="async" src="assets/ikki-mobile.webp" alt="이끼아카이브 홈페이지 모바일 화면" width="780" height="1688"></div>
         </div>
       </div>
     </div>
