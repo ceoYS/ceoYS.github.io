@@ -215,7 +215,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .lock span{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line-strong);border-radius:999px;padding:8px 13px;font-size:11.5px;font-weight:700;color:var(--ink-2);box-shadow:0 6px 16px -10px rgba(17,20,24,.4)}
 .lock span::before{content:"";width:9px;height:11px;border:1.6px solid var(--ink-2);border-radius:2px;box-shadow:0 -5px 0 -1px transparent;background:
   radial-gradient(circle at 50% 38%,var(--ink-2) 1.4px,transparent 1.6px)}
-.card-cta{display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:24px;background:var(--brand-soft);border-color:#cfe0ff;align-self:stretch;min-height:220px}
+.card-cta{display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:24px;background:var(--brand-soft);border-color:#cfe0ff;align-self:start;min-height:210px}
 .card-cta b{display:block;font-size:19px;line-height:1.42;letter-spacing:-.03em}
 .card-cta p{margin-top:8px;font-size:13px;color:var(--ink-2);line-height:1.62}
 
@@ -275,8 +275,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .case .info li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border:1.4px solid var(--brand);border-radius:50%}
 .case .info .links{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
 .case-shot{position:relative;border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:18px 18px 0;overflow:hidden}
-.case-shot .pc{width:100%;border-radius:10px 10px 0 0;border:1px solid var(--line);border-bottom:0}
-.case-shot .mobile{position:absolute;right:14px;bottom:0;width:88px;border:3px solid #14171c;border-radius:14px;overflow:hidden}
+.case-shot .pc{width:100%;max-height:420px;object-fit:cover;object-position:top center;border-radius:10px 10px 0 0;border:1px solid var(--line);border-bottom:0}
+.case-shot .mobile{position:absolute;right:14px;bottom:0;width:92px;border:3px solid #14171c;border-radius:14px;overflow:hidden;box-shadow:0 12px 26px -14px rgba(14,17,22,.5)}
 .case-shot .mobile img{width:100%}
 
 /* ---------- plans ---------- */
@@ -839,8 +839,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           </div>
         </div>
         <div class="case-shot">
-          <img class="pc" src="assets/ikki-pc.webp" alt="이끼아카이브 홈페이지 PC 화면: 어두운 배경에 천장에 매단 초록 행잉 작품과 ‘공간에 숲을 들입니다’ 문구" width="1200" height="750">
-          <div class="mobile"><img src="assets/ikki-mobile.webp" alt="이끼아카이브 홈페이지 모바일 화면" width="390" height="844"></div>
+          <img class="pc" src="assets/ikki-pc.webp" alt="이끼아카이브 홈페이지 PC 화면: 어두운 배경에 천장에 매단 초록 행잉 작품과 ‘공간에 숲을 들입니다’ 문구" width="1280" height="1360">
+          <div class="mobile"><img src="assets/ikki-mobile.webp" alt="이끼아카이브 홈페이지 모바일 화면" width="780" height="1688"></div>
         </div>
       </div>
     </div>
