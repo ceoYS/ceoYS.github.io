@@ -1043,8 +1043,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     panels.forEach(function(p,k){p.setAttribute('data-active',k===i?'true':'false');});
     if(focus){tabs[i].focus();}
   }
+  var keys=['interior','cafe','craft'];
+  var q=null;
+  try{q=new URLSearchParams(location.search).get('tab');}catch(e){}
+  var start=keys.indexOf(q||'');
+  select(start<0?0:start,false);
+
   tabs.forEach(function(t,i){
-    t.addEventListener('click',function(){select(i,false);});
+    t.addEventListener('click',function(){
+      select(i,false);
+      try{history.replaceState(null,'',i===0?location.pathname:location.pathname+'?tab='+keys[i]);}catch(e){}
+    });
     t.addEventListener('keydown',function(e){
       var n=null;
       if(e.key==='ArrowRight'){n=(i+1)%tabs.length;}
