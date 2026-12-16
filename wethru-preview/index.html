@@ -199,14 +199,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .mini-info{display:grid;gap:0;flex:0 0 auto}
 .mini-info div{display:flex;justify-content:space-between;font-size:10.5px;color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:5px}
 .mini-info div b{font-weight:600;color:var(--ink)}
-.mini-map{height:88px;border-radius:9px;background:
-  linear-gradient(#f2f4f7,#f2f4f7) padding-box,
-  repeating-linear-gradient(90deg,transparent 0 26px,#e3e7ed 26px 27px) border-box;
-  position:relative;overflow:hidden;border:1px solid var(--line)}
-.mini-map .road{position:absolute;left:-10%;right:-10%;height:9px;background:#fdfaf0;border-top:1px solid #efe9d6;border-bottom:1px solid #efe9d6}
-.mini-map .r1{top:34px;transform:rotate(-4deg)}
-.mini-map .r2{top:64px;transform:rotate(3deg)}
-.mini-map .pin{position:absolute;left:50%;top:44px;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:50% 50% 50% 0;background:var(--brand);rotate:-45deg;box-shadow:0 0 0 3px rgba(49,130,246,.22)}
+.mini-map{height:88px;border-radius:9px;position:relative;overflow:hidden;border:1px solid var(--line);background:#eff2f6}
+.mini-map .blk{position:absolute;background:#e2e7ee;border-radius:2px}
+.mini-map .b1{left:10px;top:8px;width:52px;height:26px}
+.mini-map .b2{left:70px;top:8px;width:38px;height:18px}
+.mini-map .b3{left:10px;top:44px;width:40px;height:22px}
+.mini-map .b4{left:120px;top:46px;width:58px;height:30px}
+.mini-map .b5{left:190px;top:10px;width:44px;height:30px}
+.mini-map .rd{position:absolute;background:#fbfcfd;border-top:1px solid #e6eaef;border-bottom:1px solid #e6eaef}
+.mini-map .r1{left:-8%;right:-8%;top:38px;height:12px;transform:rotate(-3deg)}
+.mini-map .r2{top:-10%;bottom:-10%;left:104px;width:11px;transform:rotate(2deg);border:0;border-left:1px solid #e6eaef;border-right:1px solid #e6eaef}
+.mini-map .pin{position:absolute;left:52%;top:44px;transform:translate(-50%,-50%);width:13px;height:13px;border-radius:50% 50% 50% 0;background:var(--brand);rotate:-45deg;box-shadow:0 0 0 3px rgba(49,130,246,.22)}
 .mini-faq{display:grid;gap:6px;flex:0 0 auto}
 .mini-faq div{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:10.5px;color:var(--ink-2);border:1px solid var(--line);border-radius:8px;padding:7px 9px}
 .mini-faq i{font-style:normal;color:var(--ink-3)}
@@ -659,7 +662,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <div class="shot">
             <div class="mini">
               <div class="mini-map" style="height:104px">
-                <span class="road r1"></span><span class="road r2"></span><span class="pin"></span>
+                <span class="blk b1"></span><span class="blk b2"></span><span class="blk b3"></span><span class="blk b4"></span><span class="blk b5"></span>
+                <span class="rd r1"></span><span class="rd r2"></span><span class="pin"></span>
               </div>
               <div class="mini-info">
                 <div><span>영업시간</span><b>10:00 – 19:00</b></div>
